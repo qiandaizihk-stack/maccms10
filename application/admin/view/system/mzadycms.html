@@ -1,0 +1,1983 @@
+﻿{include file="../../../application/admin/view/public/head" /}
+<div class="page-container">
+    <form class="layui-form layui-form-pane" action="">
+        <div class="layui-tab layui-tab-brief">
+            <ul class="layui-tab-title">
+                <li class="layui-this">主题说明</li>
+                <li class="">站点设置</li>
+                <li class="">导航菜单</li>
+                <li class="">首页配置</li>
+                <li class="">全局配置</li>
+                <li class="">个性配置</li>
+                <li class="">广告管理</li>
+                <li class="">特色插件</li>
+                <li class="">打赏作者</li>
+                <li class="">字体图标</li>
+                 <li class="">更新日志</li>
+            </ul>
+            <div class="layui-tab-content">
+                <!--首页-->
+                <div class="layui-tab-item layui-show">
+                   <blockquote class="layui-elem-quote" style="margin: 20px 0;">
+                	苹果CMS主题模板
+                    </blockquote>
+                    <div class="layui-col-md4" style="padding-right: 10px;">
+                        <table class="layui-table">
+                            <thead>
+                            <tr><th colspan="2" scope="col">出品网站</th></tr>
+                            </thead>
+                              <tr><td>出品方</td><td><span class="layui-badge">苹果cms盒子</span></td></tr>
+                            <thead>
+                            <tr><th colspan="2" scope="col">主题简介</th></tr>
+                            </thead>
+                              <tr><td>主题名称</td><td><span>MizhiAdy-V10觅知爱电影MizhiAdy全后台优化版模板</span></td></tr>    
+                              <tr><td>适用系统</td><td><span class="layui-badge">MACCMS V10</span></td></tr>
+                              <tr><td>主题作者</td><td>maccmsbox.com</td></tr>
+                              <tr><td>当前版本</td><td><span class="layui-badge">V2.0</td></tr>
+                              <tr><td>更新时间</td><td>2025-04-01</td></tr>
+                              </div>
+                               <thead>
+                               <tr><td> <span class="layui-badge">演示站</th></tr>
+                              </thead>
+
+                      
+                             <tr><td> <span class="layui-badge">关于版本</td><td>觅知V2.0</td></tr>
+                            
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="layui-col-md8">
+                        <table class="layui-table">
+
+              
+                            <thead>
+                            <tr><th>安装环境</th></tr>
+                            </thead>
+                            <tbody>
+                            <tr><td>1. 推荐使用PHP版本≥5.6以上8.0以下版本</td></tr>
+                            <tr><td>2. 主题文件读写权限755</td></tr>
+                            <tr><td>3. 不兼容IE8及以下浏览器</td></tr>
+                            <tr><td>4. 主题具备可复制性，请勿传播</td></tr>
+                            <tr><td>5. 非技术人员请勿私自修改主题核心文件</td></tr>
+                           	
+                            </tbody>
+                        </table>
+                    </div>
+                                   
+                <div class="layui-row">
+	            <blockquote class="layui-elem-quote" style="margin: 20px 0;">
+		        快捷入口： 
+		        <a class="layui-btn layui-btn-primary theme" target='_blank' href="https://github.com/magicblack/maccms10">苹果cms-github</a>
+		        <a class="layui-btn layui-btn-primary theme" target='_blank' href="https://maccmsbox.com/">苹果cms盒子</a> 
+
+				
+		
+            	</blockquote>
+                </div>
+                </div>
+                <!--首页end-->
+
+                <div class="layui-tab-item ">
+                    <div class="layui-form-item">
+                        <label class="layui-form-label">网站logo：</label>
+                        <div class="layui-input-inline w400">
+                            <input type="text" name="mzadycms[s1][logo1]" placeholder="网站logo" value="{$config['mzadycms']['s1']['logo1']}" class="layui-input upload-input" placeholder="建议350*120">
+                        </div>
+                        <div class="layui-input-inline w100">
+                            <button type="button" class="layui-btn layui-btn-primary layui-upload" lay-data="{data:{thumb:0,thumb_class:'mzadycms[s1][logo1]'}}" id="upload1">选择文件</button>
+                        </div>
+                        <div class="layui-form-mid layui-word-aux">推荐尺寸：350px*120px</div>
+                    </div>
+                     <div class="layui-form-item">
+                        <label class="layui-form-label">网站图标ICO：</label>
+                        <div class="layui-input-inline w400">
+                            <input type="text" name="mzadycms[s1][logo3]" placeholder="网站图标ICO" value="{$config['mzadycms']['s1']['logo3']}" class="layui-input upload-input" placeholder="建议80*80">
+                        </div>
+                        <div class="layui-input-inline w100">
+                            <button type="button" class="layui-btn layui-btn-primary layui-upload" lay-data="{data:{thumb:0,thumb_class:'mzadycms[s1][logo3]'}}" id="upload2">选择文件</button>
+                        </div>
+                    </div>                   
+                    
+                    <div class="layui-form-item">
+                        <label class="layui-form-label">懒加载图：</label>
+                        <div class="layui-input-inline w400">
+                            <input type="text" name="mzadycms[s1][pic]" placeholder="懒加载图片" value="{$config['mzadycms']['s1']['pic']}" class="layui-input upload-input" placeholder="建议300*500">
+                        </div>
+                        <div class="layui-input-inline w100">
+                            <button type="button" class="layui-btn layui-btn-primary layui-upload" lay-data="{data:{thumb:0,thumb_class:'mzadycms[s1][pic]'}}" id="upload3">选择文件</button>
+                        </div>
+                    </div>
+                    <div class="layui-form-item">
+                        <label class="layui-form-label">无图默认图片：</label>
+                        <div class="layui-input-inline w400">
+                            <input type="text" name="mzadycms[s1][errorpic]" placeholder="当图片时无法显示时默认的图片" value="{$config['mzadycms']['s1']['errorpic']}" class="layui-input upload-input" placeholder="建议300*500">
+                        </div>
+                        <div class="layui-input-inline w100">
+                            <button type="button" class="layui-btn layui-btn-primary layui-upload" lay-data="{data:{thumb:0,thumb_class:'mzadycms[s1][errorpic]'}}" id="upload4">选择文件</button>
+                        </div>
+                    </div>
+                    <div class="layui-form-item">
+                        <label class="layui-form-label">登入日间背景：</label>
+                        <div class="layui-input-inline w400">
+                            <input type="text" name="mzadycms[s1][loginpic]" placeholder="登入注册页日间背景图片" value="{$config['mzadycms']['s1']['loginpic']}" class="layui-input upload-input" placeholder="建议300*500">
+                        </div>
+                        <div class="layui-input-inline w100">
+                            <button type="button" class="layui-btn layui-btn-primary layui-upload" lay-data="{data:{thumb:0,thumb_class:'mzadycms[s1][loginpic]'}}" id="upload5">选择文件</button>
+                        </div>
+                    </div> 
+                    <div class="layui-form-item">
+                        <label class="layui-form-label">登入夜间背景：</label>
+                        <div class="layui-input-inline w400">
+                            <input type="text" name="mzadycms[s1][regpic]" placeholder="登入注册页夜间背景图片" value="{$config['mzadycms']['s1']['regpic']}" class="layui-input upload-input" placeholder="建议300*500">
+                        </div>
+                        <div class="layui-input-inline w100">
+                            <button type="button" class="layui-btn layui-btn-primary layui-upload" lay-data="{data:{thumb:0,thumb_class:'mzadycms[s1][regpic]'}}" id="upload6">选择文件</button>
+                        </div>
+                    </div> 
+
+
+                     <div class="layui-form-item">
+                                    <label class="layui-form-label">CDN加速文件</label>
+                                    <div class="layui-input-block">
+                                        <div class="layui-input-inline w70">
+                                            <input type="checkbox" name="mzadycms[s2][cdnjs]" {if condition="$config['mzadycms']['s2']['cdnjs'] == 1" }checked{/if} value="1" lay-skin="switch" lay-text="CDN|本地">
+                                        </div>
+                                        <div class="layui-form-mid layui-word-aux">默认为本地加载 如开启将使用-字节公共库CDN加速JS文件,提升网站加载速度，关闭则是本地文件，因为是国内字节CDN，国外用户请用本地无法访问</div>
+                                    </div></div>
+                                    
+                    
+                    <div class="layui-form-item">
+                      <label class="layui-form-label">全站主题颜色：</label>
+                        <div class="layui-input-inline w500"><input name="mzadycms[s1][themecolor]" type="text" value="{$config['mzadycms']['s1']['themecolor']}" size="60" class="layui-input"></div> 
+                         <div class="layui-form-mid layui-word-aux">主题颜色如：#007aff</div>
+                        </div> 
+                    
+                    
+                    
+                    
+                       <div class="layui-form-item">
+                        <label class="layui-form-label">搜索框文字：</label>
+                        <div class="layui-input-inline w500">
+                            <input name="mzadycms[s1][searchwd]" type="text" value="{$config['mzadycms']['s1']['searchwd']}" size="60" class="layui-input" placeholder="搜索框文字">
+                        </div>
+                    </div>
+
+                    <div class="layui-form-item">
+                        <label class="layui-form-label">底部声明：</label>
+                        <div class="layui-input-block w500">
+                            <textarea name="mzadycms[s1][sm]" class="layui-textarea" placeholder="底部声明">{$config['mzadycms']['s1']['sm']}</textarea>
+                        </div>
+                    </div>
+
+                </div>
+        
+        
+        
+                <div class="layui-tab-item">
+                <div class="layui-tab layui-tab-card">
+                    <ul class="layui-tab-title">
+                    <li class="layui-this">电脑端导航</li>
+                     <li>手机端底部导航</li>
+                     <li>APP下载</li>
+<!--                     <li>手机端导航</li>
+                    <li>右下角菜单</li>
+                     <li>手机端底部导航</li>-->
+                    </ul>
+                     <div class="layui-tab-content">
+                          <div class="layui-tab-item layui-show">  
+<!--电脑端导航开始-->
+                    <div class="layui-form-item">
+                      <label class="layui-form-label">导航分类ID：</label>
+                        <div class="layui-input-inline w300"><input name="mzadycms[s2][daohangid]" type="text" value="{$config['mzadycms']['s2']['daohangid']}" size="60" class="layui-input"></div> 
+                         <div class="layui-form-mid layui-word-aux">默认顶部导航分类ID为parent,一级或二级分类id，多个用,隔开 【推荐最多7个】</div>
+                        </div> 
+                    <div class="layui-form-item">
+                        <label class="layui-form-label">导航分类图标</label>
+                        <div class="layui-input-block">
+                        <div class="layui-input-inline w300">
+                    <input type="radio" name="mzadycms[s2][pcdhicon]" value="0" title="关闭" {if condition="$config['mzadycms']['s2']['pcdhicon'] == 0"}checked {/if}>
+                     <input type="radio" name="mzadycms[s2][pcdhicon]" value="1" title="开启" {if condition="$config['mzadycms']['s2']['pcdhicon'] == 1"}checked {/if}>
+                        </div>
+                        </div>
+                    </div> 
+                    <div class="layui-form-item"><label class="layui-form-label">友情提示</label><div class="layui-input-block"><blockquote class="layui-elem-quote" style="padding: 10px;">建议导航分类显示7个即可，否则导航分类过多溢出影响美观。</blockquote></div></div>
+                           <div class="layui-form-item">
+                        <label class="layui-form-label">默认图标：</label>
+                        <div class="layui-input-inline w300"><input name="mzadycms[s2][iconmr]" type="text" value="{$config['mzadycms']['s2']['iconmr']}" size="60" class="layui-input"></div> 
+                         <div class="layui-form-mid layui-word-aux">图标请移步字体图标页面观看</div>
+                        </div> 
+                      <div class="layui-form-item">
+                      <label class="layui-form-label">菜单一的id：</label>
+                        <div class="layui-input-inline w70"><input name="mzadycms[s2][num1]" type="text" value="{$config['mzadycms']['s2']['num1']}" size="60" class="layui-input"></div> 
+                        <label class="layui-form-label">菜单一的图标：</label>
+                        <div class="layui-input-inline w300"><input name="mzadycms[s2][icon1]" type="text" value="{$config['mzadycms']['s2']['icon1']}" size="60" class="layui-input"></div> 
+                         <div class="layui-form-mid layui-word-aux">图标请移步字体图标页面观看</div>
+                        </div>  
+                            <div class="layui-form-item">
+                      <label class="layui-form-label">菜单二的id：</label>
+                        <div class="layui-input-inline w70"><input name="mzadycms[s2][num2]" type="text" value="{$config['mzadycms']['s2']['num2']}" size="60" class="layui-input"></div> 
+                        <label class="layui-form-label">菜单二的图标：</label>
+                        <div class="layui-input-inline w300"><input name="mzadycms[s2][icon2]" type="text" value="{$config['mzadycms']['s2']['icon2']}" size="60" class="layui-input"></div> 
+                         <div class="layui-form-mid layui-word-aux">图标请移步字体图标页面观看</div>
+                        </div>  
+                        
+                        <div class="layui-form-item">
+                      <label class="layui-form-label">菜单三的id：</label>
+                        <div class="layui-input-inline w70"><input name="mzadycms[s2][num3]" type="text" value="{$config['mzadycms']['s2']['num3']}" size="60" class="layui-input"></div> 
+                        <label class="layui-form-label">菜单三的图标：</label>
+                        <div class="layui-input-inline w300"><input name="mzadycms[s2][icon3]" type="text" value="{$config['mzadycms']['s2']['icon3']}" size="60" class="layui-input"></div> 
+                         <div class="layui-form-mid layui-word-aux">图标请移步字体图标页面观看</div>
+                        </div>  
+                        
+                        <div class="layui-form-item">
+                      <label class="layui-form-label">菜单四的id：</label>
+                        <div class="layui-input-inline w70"><input name="mzadycms[s2][num4]" type="text" value="{$config['mzadycms']['s2']['num4']}" size="60" class="layui-input"></div> 
+                        <label class="layui-form-label">菜单四的图标：</label>
+                        <div class="layui-input-inline w300"><input name="mzadycms[s2][icon4]" type="text" value="{$config['mzadycms']['s2']['icon4']}" size="60" class="layui-input"></div> 
+                         <div class="layui-form-mid layui-word-aux">图标请移步字体图标页面观看</div>
+                        </div>  
+                        
+                         <div class="layui-form-item">
+                      <label class="layui-form-label">菜单五的id：</label>
+                        <div class="layui-input-inline w70"><input name="mzadycms[s2][num5]" type="text" value="{$config['mzadycms']['s2']['num5']}" size="60" class="layui-input"></div> 
+                        <label class="layui-form-label">菜单五的图标：</label>
+                        <div class="layui-input-inline w300"><input name="mzadycms[s2][icon5]" type="text" value="{$config['mzadycms']['s2']['icon5']}" size="60" class="layui-input"></div> 
+                         <div class="layui-form-mid layui-word-aux">图标请移步字体图标页面观看</div>
+                        </div> 
+                        
+                         <div class="layui-form-item">
+                      <label class="layui-form-label">菜单六的id：</label>
+                        <div class="layui-input-inline w70"><input name="mzadycms[s2][num6]" type="text" value="{$config['mzadycms']['s2']['num6']}" size="60" class="layui-input"></div> 
+                        <label class="layui-form-label">菜单六的图标：</label>
+                        <div class="layui-input-inline w300"><input name="mzadycms[s2][icon6]" type="text" value="{$config['mzadycms']['s2']['icon6']}" size="60" class="layui-input"></div> 
+                         <div class="layui-form-mid layui-word-aux">图标请移步字体图标页面观看</div>
+                        </div> 
+                        
+                        <div class="layui-form-item">
+                      <label class="layui-form-label">菜单七的id：</label>
+                        <div class="layui-input-inline w70"><input name="mzadycms[s2][num7]" type="text" value="{$config['mzadycms']['s2']['num7']}" size="60" class="layui-input"></div> 
+                        <label class="layui-form-label">菜单七的图标：</label>
+                        <div class="layui-input-inline w300"><input name="mzadycms[s2][icon7]" type="text" value="{$config['mzadycms']['s2']['icon7']}" size="60" class="layui-input"></div> 
+                         <div class="layui-form-mid layui-word-aux">图标请移步字体图标页面观看</div>
+                        </div> 
+                        </div>  
+                        <!--电脑端导航结束-->
+                         
+                        
+                           
+                     
+                    <!--手机端底部导航开始-->
+                     <div class="layui-tab-item">
+                        <div class="layui-form-item">
+                           <label class="layui-form-label">导航菜单</label>
+                        <div class="layui-input-inline w70">
+							<select name="mzadycms[s5][wapsydh]">
+                                <option value="0" {if condition="$config['mzadycms']['s5']['wapsydh'] == 0"}selected {/if}>关闭</option>
+                                <option value="1" {if condition="$config['mzadycms']['s5']['wapsydh'] == 1"}selected {/if}>开启</option>
+                            </select>
+						</div>     
+                      <label class="layui-form-label">导航分类ID：</label>
+                        <div class="layui-input-inline w300"><input name="mzadycms[s5][wapdaohangid]" type="text" value="{$config['mzadycms']['s5']['wapdaohangid']}" size="60" class="layui-input"></div> 
+                         <div class="layui-form-mid layui-word-aux">默认导航分类ID为parent,一级或二级分类id，多个用,隔开 【请填写ID再配置下面的ID和图标】</div>
+                        </div> 
+                               <div class="layui-form-item">
+                        <label class="layui-form-label">默认图标：</label>
+                        <div class="layui-input-inline w300"><input name="mzadycms[s5][wapiconmr]" type="text" value="{$config['mzadycms']['s5']['wapiconmr']}" size="60" class="layui-input"></div> 
+                         <div class="layui-form-mid layui-word-aux">图标请移步字体图标页面观看</div>
+                        </div> 
+                         <div class="layui-form-item">
+                      <label class="layui-form-label">菜单一的id：</label>
+                        <div class="layui-input-inline w70"><input name="mzadycms[s5][wapnum1]" type="text" value="{$config['mzadycms']['s5']['wapnum1']}" size="60" class="layui-input"></div> 
+                        <label class="layui-form-label">菜单一的图标：</label>
+                        <div class="layui-input-inline w300"><input name="mzadycms[s5][wapicon1]" type="text" value="{$config['mzadycms']['s5']['wapicon1']}" size="60" class="layui-input"></div> 
+                         <div class="layui-form-mid layui-word-aux">图标请移步字体图标页面观看</div>
+                        </div>  
+                            <div class="layui-form-item">
+                      <label class="layui-form-label">菜单二的id：</label>
+                        <div class="layui-input-inline w70"><input name="mzadycms[s5][wapnum2]" type="text" value="{$config['mzadycms']['s5']['wapnum2']}" size="60" class="layui-input"></div> 
+                        <label class="layui-form-label">菜单二的图标：</label>
+                        <div class="layui-input-inline w300"><input name="mzadycms[s5][wapicon2]" type="text" value="{$config['mzadycms']['s5']['wapicon2']}" size="60" class="layui-input"></div> 
+                         <div class="layui-form-mid layui-word-aux">图标请移步字体图标页面观看</div>
+                        </div>  
+                        
+                        <div class="layui-form-item">
+                      <label class="layui-form-label">菜单三的id：</label>
+                        <div class="layui-input-inline w70"><input name="mzadycms[s5][wapnum3]" type="text" value="{$config['mzadycms']['s5']['wapnum3']}" size="60" class="layui-input"></div> 
+                        <label class="layui-form-label">菜单三的图标：</label>
+                        <div class="layui-input-inline w300"><input name="mzadycms[s5][wapicon3]" type="text" value="{$config['mzadycms']['s5']['wapicon3']}" size="60" class="layui-input"></div> 
+                         <div class="layui-form-mid layui-word-aux">图标请移步字体图标页面观看</div>
+                        </div>  
+                        
+                        <div class="layui-form-item">
+                      <label class="layui-form-label">菜单四的id：</label>
+                        <div class="layui-input-inline w70"><input name="mzadycms[s5][wapnum4]" type="text" value="{$config['mzadycms']['s5']['wapnum4']}" size="60" class="layui-input"></div> 
+                        <label class="layui-form-label">菜单四的图标：</label>
+                        <div class="layui-input-inline w300"><input name="mzadycms[s5][wapicon4]" type="text" value="{$config['mzadycms']['s5']['wapicon4']}" size="60" class="layui-input"></div> 
+                         <div class="layui-form-mid layui-word-aux">图标请移步字体图标页面观看</div>
+                        </div>  
+                        
+                         <div class="layui-form-item">
+                      <label class="layui-form-label">菜单五的id：</label>
+                        <div class="layui-input-inline w70"><input name="mzadycms[s5][wapnum5]" type="text" value="{$config['mzadycms']['s5']['wapnum5']}" size="60" class="layui-input"></div> 
+                        <label class="layui-form-label">菜单五的图标：</label>
+                        <div class="layui-input-inline w300"><input name="mzadycms[s5][wapicon5]" type="text" value="{$config['mzadycms']['s5']['wapicon5']}" size="60" class="layui-input"></div> 
+                         <div class="layui-form-mid layui-word-aux">图标请移步字体图标页面观看</div>
+                        </div> 
+                        
+                         <div class="layui-form-item">
+						<div class="layui-form-item">
+                        <label class="layui-form-label">自定义菜单1</label>
+                        <div class="layui-input-inline w70">
+							<select name="mzadycms[s5][wapdiy1]">
+                                <option value="0" {if condition="$config['mzadycms']['s5']['wapdiy1'] == 0"}selected {/if}>隐藏</option>
+                                <option value="1" {if condition="$config['mzadycms']['s5']['wapdiy1'] == 1"}selected {/if}>显示</option>
+                            </select>
+						</div>
+                        <div class="layui-input-inline w100">
+                            <input type="text" name="mzadycms[s5][wapdiy1name]" placeholder="菜单名称" value="{$config['mzadycms']['s5']['wapdiy1name']}" class="layui-input">
+                        </div>
+                        <div class="layui-input-inline w300">
+                            <input type="text" name="mzadycms[s5][wapdiy1url]" placeholder="菜单链接" value="{$config['mzadycms']['s5']['wapdiy1url']}" class="layui-input">
+                        </div>
+                           <div class="layui-input-inline w300">
+                            <input type="text" name="mzadycms[s5][wapdiy1icon]" placeholder="菜单图标" value="{$config['mzadycms']['s5']['wapdiy1icon']}" class="layui-input">
+                        </div>
+						</div>
+                    </div>  
+                    
+                       
+                         <div class="layui-form-item">
+						<div class="layui-form-item">
+                        <label class="layui-form-label">自定义菜单2</label>
+                        <div class="layui-input-inline w70">
+							<select name="mzadycms[s5][wapdiy2]">
+                                <option value="0" {if condition="$config['mzadycms']['s5']['wapdiy2'] == 0"}selected {/if}>隐藏</option>
+                                <option value="1" {if condition="$config['mzadycms']['s5']['wapdiy2'] == 1"}selected {/if}>显示</option>
+                            </select>
+						</div>
+                        <div class="layui-input-inline w100">
+                            <input type="text" name="mzadycms[s5][wapdiy2name]" placeholder="菜单名称" value="{$config['mzadycms']['s5']['wapdiy2name']}" class="layui-input">
+                        </div>
+                        <div class="layui-input-inline w300">
+                            <input type="text" name="mzadycms[s5][wapdiy2url]" placeholder="菜单链接" value="{$config['mzadycms']['s5']['wapdiy2url']}" class="layui-input">
+                        </div>
+                           <div class="layui-input-inline w300">
+                            <input type="text" name="mzadycms[s5][wapdiy2icon]" placeholder="菜单图标" value="{$config['mzadycms']['s5']['wapdiy2icon']}" class="layui-input">
+                        </div>
+						</div>
+                    </div>
+                    <!--手机端底部导航结束-->
+                    </div>
+                <!--APP下载开始-->
+                         <div class="layui-tab-item">
+                       <div class="layui-form-item">
+                        <label class="layui-form-label">APP下载按钮</label>
+                        <div class="layui-input-block">
+                        <div class="layui-input-inline w300">
+                            <input type="radio" name="mzadycms[s2][APP1_on]" value="0" title="关闭" {if condition="$config['mzadycms']['s2']['APP1_on'] == 0"}checked {/if}>
+                            <input type="radio" name="mzadycms[s2][APP1_on]" value="1" title="开启" {if condition="$config['mzadycms']['s2']['APP1_on'] == 1"}checked {/if}>
+                        </div>
+                        </div>
+                    </div>  
+                    
+                         <div class="layui-form-item">
+						<div class="layui-form-item">
+                        <label class="layui-form-label">APP显示设置</label>
+
+                         <div class="layui-input-inline w200">
+                            <input type="text" name="mzadycms[s2][APP1_ico]" placeholder="APP图标名称" value="{$config['mzadycms']['s2']['APP1_ico']}" class="layui-input">
+                        </div>
+                        
+                         <div class="layui-input-inline w200">
+                            <input type="text" name="mzadycms[s2][APP1_text1]" placeholder="APP图标右上角显示的文字" value="{$config['mzadycms']['s2']['APP1_text1']}" class="layui-input">
+                        </div>
+                        <div class="layui-input-inline w200">
+                            <input type="text" name="mzadycms[s2][APP1_text2]" placeholder="鼠标移动上去的显示的文字" value="{$config['mzadycms']['s2']['APP1_text2']}" class="layui-input">
+                        </div>
+                        <div class="layui-input-inline w300">
+                            <input type="text" name="mzadycms[s2][APP1_url]" placeholder="APP跳转下载链接" value="{$config['mzadycms']['s2']['APP1_url']}" class="layui-input">
+                        </div>
+						</div>
+                         </div>  
+ 
+                    </div>  
+                    <!--APP下载结束-->
+                     <div class="layui-tab-item">
+                     <div class="layui-form-item">
+                        <label class="layui-form-label">底部导航</label>
+                        <div class="layui-input-block">
+                        <div class="layui-input-inline w300">
+                    <input type="radio" name="mzadycms[s2][dbdh]" value="0" title="关闭" {if condition="$config['mzadycms']['s2']['dbdh'] == 0"}checked {/if}>
+                     <input type="radio" name="mzadycms[s2][dbdh]" value="1" title="开启" {if condition="$config['mzadycms']['s2']['dbdh'] == 1"}checked {/if}>
+                        </div>
+                        </div>
+                    </div>   
+                     <div class="layui-form-item">
+                      <label class="layui-form-label">导航分类ID：</label>
+                        <div class="layui-input-inline w300"><input name="mzadycms[s6][wapdaohangid]" type="text" value="{$config['mzadycms']['s6']['wapdaohangid']}" size="60" class="layui-input"></div> 
+                         <div class="layui-form-mid layui-word-aux">默认导航分类ID为parent,一级或二级分类id，多个用,隔开 【请填写ID再配置下面的ID和图标】</div>
+                        </div> 
+                        
+                        <div class="layui-form-item">
+                      <label class="layui-form-label">菜单一的id：</label>
+                        <div class="layui-input-inline w70"><input name="mzadycms[s6][num1]" type="text" value="{$config['mzadycms']['s6']['num1']}" size="60" class="layui-input"></div> 
+                        <label class="layui-form-label">菜单一的图标：</label>
+                        <div class="layui-input-inline w300"><input name="mzadycms[s6][icon1]" type="text" value="{$config['mzadycms']['s6']['icon1']}" size="60" class="layui-input"></div> 
+                         <div class="layui-form-mid layui-word-aux">图标请移步字体图标页面观看</div>
+                        </div> 
+                                         <div class="layui-form-item">
+                      <label class="layui-form-label">菜单二的id：</label>
+                        <div class="layui-input-inline w70"><input name="mzadycms[s6][num2]" type="text" value="{$config['mzadycms']['s6']['num2']}" size="60" class="layui-input"></div> 
+                        <label class="layui-form-label">菜单二的图标：</label>
+                        <div class="layui-input-inline w300"><input name="mzadycms[s6][icon2]" type="text" value="{$config['mzadycms']['s6']['icon2']}" size="60" class="layui-input"></div> 
+                         <div class="layui-form-mid layui-word-aux">图标请移步字体图标页面观看</div>
+                        </div>  
+                                    <div class="layui-form-item">
+                      <label class="layui-form-label">菜单三的id：</label>
+                        <div class="layui-input-inline w70"><input name="mzadycms[s6][num3]" type="text" value="{$config['mzadycms']['s6']['num3']}" size="60" class="layui-input"></div> 
+                        <label class="layui-form-label">菜单三的图标：</label>
+                        <div class="layui-input-inline w300"><input name="mzadycms[s6][icon3]" type="text" value="{$config['mzadycms']['s6']['icon3']}" size="60" class="layui-input"></div> 
+                         <div class="layui-form-mid layui-word-aux">图标请移步字体图标页面观看</div>
+                        </div>  
+                                               
+                        <div class="layui-form-item">
+                      <label class="layui-form-label">菜单四的id：</label>
+                        <div class="layui-input-inline w70"><input name="mzadycms[s6][num4]" type="text" value="{$config['mzadycms']['s6']['num4']}" size="60" class="layui-input"></div> 
+                        <label class="layui-form-label">菜单四的图标：</label>
+                        <div class="layui-input-inline w300"><input name="mzadycms[s6][icon4]" type="text" value="{$config['mzadycms']['s6']['icon4']}" size="60" class="layui-input"></div> 
+                         <div class="layui-form-mid layui-word-aux">图标请移步字体图标页面观看</div>
+                        </div>  
+                        
+                         <div class="layui-form-item">
+                      <label class="layui-form-label">菜单五的id：</label>
+                        <div class="layui-input-inline w70"><input name="mzadycms[s6][num5]" type="text" value="{$config['mzadycms']['s6']['num5']}" size="60" class="layui-input"></div> 
+                        <label class="layui-form-label">菜单五的图标：</label>
+                        <div class="layui-input-inline w300"><input name="mzadycms[s6][icon5]" type="text" value="{$config['mzadycms']['s6']['icon5']}" size="60" class="layui-input"></div> 
+                         <div class="layui-form-mid layui-word-aux">图标请移步字体图标页面观看</div>
+                        </div> 
+                           <div class="layui-form-item">
+                        <label class="layui-form-label">默认图标：</label>
+                        <div class="layui-input-inline w300"><input name="mzadycms[s6][iconmr]" type="text" value="{$config['mzadycms']['s6']['iconmr']}" size="60" class="layui-input"></div> 
+                         <div class="layui-form-mid layui-word-aux">图标请移步字体图标页面观看</div>
+                        </div> 
+                         <div class="layui-form-item">
+						<div class="layui-form-item">
+                        <label class="layui-form-label">自定义菜单1</label>
+                        <div class="layui-input-inline w70">
+							<select name="mzadycms[s6][diy1]">
+                                <option value="0" {if condition="$config['mzadycms']['s6']['diy1'] == 0"}selected {/if}>隐藏</option>
+                                <option value="1" {if condition="$config['mzadycms']['s6']['diy1'] == 1"}selected {/if}>显示</option>
+                            </select>
+						</div>
+                        <div class="layui-input-inline w300">
+                            <input type="text" name="mzadycms[s6][diy1name]" placeholder="菜单名称" value="{$config['mzadycms']['s6']['diy1name']}" class="layui-input">
+                        </div>
+                        <div class="layui-input-inline w300">
+                            <input type="text" name="mzadycms[s6][diy1url]" placeholder="菜单链接" value="{$config['mzadycms']['s6']['diy1url']}" class="layui-input">
+                        </div>
+                           <div class="layui-input-inline w300">
+                            <input type="text" name="mzadycms[s6][diy1icon]" placeholder="菜单图标" value="{$config['mzadycms']['s6']['diy1icon']}" class="layui-input">
+                        </div>
+						</div>
+                    </div>  
+                    
+                    
+                         <div class="layui-form-item">
+						<div class="layui-form-item">
+                        <label class="layui-form-label">自定义菜单2</label>
+                        <div class="layui-input-inline w70">
+							<select name="mzadycms[s6][diy2]">
+                                <option value="0" {if condition="$config['mzadycms']['s6']['diy2'] == 0"}selected {/if}>隐藏</option>
+                                <option value="1" {if condition="$config['mzadycms']['s6']['diy2'] == 1"}selected {/if}>显示</option>
+                            </select>
+						</div>
+                        <div class="layui-input-inline w300">
+                            <input type="text" name="mzadycms[s6][diy2name]" placeholder="菜单名称" value="{$config['mzadycms']['s6']['diy2name']}" class="layui-input">
+                        </div>
+                        <div class="layui-input-inline w300">
+                            <input type="text" name="mzadycms[s6][diy2url]" placeholder="菜单链接" value="{$config['mzadycms']['s6']['diy2url']}" class="layui-input">
+                        </div>
+                           <div class="layui-input-inline w300">
+                            <input type="text" name="mzadycms[s6][diy2icon]" placeholder="菜单图标" value="{$config['mzadycms']['s6']['diy2icon']}" class="layui-input">
+                        </div>
+						</div>
+                    </div> 
+                     </div>
+              
+                     </div>
+                    </div>        
+                </div>
+                
+                 <div class="layui-tab-item">
+                      <div class="layui-tab layui-tab-card">
+                      <ul class="layui-tab-title"> 
+                     <li class="layui-this">海报设置</li>  
+                     <li>热播推荐</li>
+					 <li>站长推荐</li>
+                     <li>列表循环</li>
+                    <!-- <li>最新视频</li>-->
+                    </ul>
+                      <div class="layui-tab-content">
+                          <div class="layui-tab-item layui-show">
+
+                      <div class="layui-form-item">
+                      <label class="layui-form-label">指定推荐值：</label>
+                        <div class="layui-input-inline w70"><input name="mzadycms[s2][slidetj]" type="text" value="{$config['mzadycms']['s2']['slidetj']}" size="60" class="layui-input"></div> 
+                        <label class="layui-form-label">展示最大数量：</label>
+                        <div class="layui-input-inline w70"><input name="mzadycms[s2][slidenum]" type="text" value="{$config['mzadycms']['s2']['slidenum']}" size="60" class="layui-input"></div> 
+                         <div class="layui-form-mid layui-word-aux">幻灯片默认推荐“9”，最多显示“8”个</div>
+                        </div>  
+
+                      <div class="layui-form-item">
+                      <label class="layui-form-label">切换动画速率：</label>
+                        <div class="layui-input-inline w200"><input name="mzadycms[s2][slidspeed]" placeholder="推荐1000" type="text" value="{$config['mzadycms']['s2']['slidspeed']}" size="60" class="layui-input"></div> 
+                        
+                        
+
+                        
+                        
+                        <label class="layui-form-label"> 轮播间隔时间：</label>
+                        <div class="layui-input-inline w200"><input name="mzadycms[s2][slidedelay]" placeholder="推荐5000" type="text" value="{$config['mzadycms']['s2']['slidedelay']}" size="60" class="layui-input"></div> 
+                         <div class="layui-form-mid layui-word-aux">说明：切换动画速率比如填写的时1000则是1秒 轮播间隔时间：比如填写的时5000则是5秒切换下一张推荐：切换动画速率1000轮播间隔时间5000</div>
+                        </div>  
+
+
+
+						<div class="layui-form-item">
+                        <label class="layui-form-label">自定义幻灯片1</label>
+                        <div class="layui-input-inline w300">
+						  <input type="radio" name="mzadycms[s2][slidediy1]" value="0" title="关闭" {if condition="$config['mzadycms']['s2']['slidediy1'] == 0"}checked {/if}>
+                            <input type="radio" name="mzadycms[s2][slidediy1]" value="1" title="开启" {if condition="$config['mzadycms']['s2']['slidediy1'] == 1"}checked {/if}>
+						</div>
+			           <div class="layui-form-item">
+                        <div class="layui-input-inline w200">
+                            <input type="text" name="mzadycms[s2][slidediy1name]" placeholder="幻灯片名称" value="{$config['mzadycms']['s2']['slidediy1name']}" class="layui-input">
+                        </div>
+                        <div class="layui-input-inline w200">
+                            <input type="text" name="mzadycms[s2][slidediy1fname]" placeholder="幻灯片副标题" value="{$config['mzadycms']['s2']['slidediy1fname']}" class="layui-input">
+                        </div>                        
+                        <div class="layui-input-inline w300">
+                            <input type="text" name="mzadycms[s2][slidediy1pic]" placeholder="幻灯片图片" value="{$config['mzadycms']['s2']['slidediy1pic']}" class="layui-input">
+                        </div>
+                         <div class="layui-input-inline w200">
+                            <input type="text" name="mzadycms[s2][slidediy1url]" placeholder="幻灯片链接" value="{$config['mzadycms']['s2']['slidediy1url']}" class="layui-input">
+                        </div>			
+                        </div>
+                        
+						</div>
+                        
+						<div class="layui-form-item">
+                        <label class="layui-form-label">自定义幻灯片2</label>
+                        <div class="layui-input-inline w300">
+						  <input type="radio" name="mzadycms[s2][slidediy2]" value="0" title="关闭" {if condition="$config['mzadycms']['s2']['slidediy2'] == 0"}checked {/if}>
+                            <input type="radio" name="mzadycms[s2][slidediy2]" value="1" title="开启" {if condition="$config['mzadycms']['s2']['slidediy2'] == 1"}checked {/if}>
+						</div>
+			           <div class="layui-form-item">
+                        <div class="layui-input-inline w200">
+                            <input type="text" name="mzadycms[s2][slidediy2name]" placeholder="幻灯片名称" value="{$config['mzadycms']['s2']['slidediy2name']}" class="layui-input">
+                        </div>
+                        <div class="layui-input-inline w200">
+                            <input type="text" name="mzadycms[s2][slidediy2fname]" placeholder="幻灯片副标题" value="{$config['mzadycms']['s2']['slidediy2fname']}" class="layui-input">
+                        </div>                        
+                        <div class="layui-input-inline w300">
+                            <input type="text" name="mzadycms[s2][slidediy2pic]" placeholder="幻灯片图片" value="{$config['mzadycms']['s2']['slidediy2pic']}" class="layui-input">
+                        </div>
+                         <div class="layui-input-inline w200">
+                            <input type="text" name="mzadycms[s2][slidediy2url]" placeholder="幻灯片链接" value="{$config['mzadycms']['s2']['slidediy2url']}" class="layui-input">
+                        </div>			
+                        </div>
+                        
+						</div> 
+						
+						<div class="layui-form-item">
+                        <label class="layui-form-label">自定义幻灯片3</label>
+                        <div class="layui-input-inline w300">
+						  <input type="radio" name="mzadycms[s2][slidediy3]" value="0" title="关闭" {if condition="$config['mzadycms']['s2']['slidediy3'] == 0"}checked {/if}>
+                            <input type="radio" name="mzadycms[s2][slidediy3]" value="1" title="开启" {if condition="$config['mzadycms']['s2']['slidediy3'] == 1"}checked {/if}>
+						</div>
+			           <div class="layui-form-item">
+                        <div class="layui-input-inline w200">
+                            <input type="text" name="mzadycms[s2][slidediy3name]" placeholder="幻灯片名称" value="{$config['mzadycms']['s2']['slidediy3name']}" class="layui-input">
+                        </div>
+                        <div class="layui-input-inline w200">
+                            <input type="text" name="mzadycms[s2][slidediy3fname]" placeholder="幻灯片副标题" value="{$config['mzadycms']['s2']['slidediy3fname']}" class="layui-input">
+                        </div>                        
+                        <div class="layui-input-inline w300">
+                            <input type="text" name="mzadycms[s2][slidediy3pic]" placeholder="幻灯片图片" value="{$config['mzadycms']['s2']['slidediy3pic']}" class="layui-input">
+                        </div>
+                         <div class="layui-input-inline w200">
+                            <input type="text" name="mzadycms[s2][slidediy3url]" placeholder="幻灯片链接" value="{$config['mzadycms']['s2']['slidediy3url']}" class="layui-input">
+                        </div>			
+                        </div>
+						</div> 
+                            </div> 
+                        
+                
+                          
+                    <!--正在热播-->
+                        <div class="layui-tab-item">   
+                       <div class="layui-form-item">
+                        <label class="layui-form-label">正在热播</label>
+                        <div class="layui-input-block">
+                        <div class="layui-input-inline w300">
+                            <input type="radio" name="mzadycms[s2][hot]" value="0" title="关闭" {if condition="$config['mzadycms']['s2']['hot'] == 0"}checked {/if}>
+                            <input type="radio" name="mzadycms[s2][hot]" value="1" title="开启" {if condition="$config['mzadycms']['s2']['hot'] == 1"}checked {/if}>
+                        </div>
+                        <div class="layui-form-mid layui-word-aux">关闭=同步内容页，播放页热播关闭</div>
+                        </div>
+                    </div>
+
+                    <div class="layui-form-item">
+                            <label class="layui-form-label">标题名：</label>
+                        <div class="layui-input-inline w150">
+                            <input name="mzadycms[s2][hottitle]" type="text" value="{$config['mzadycms']['s2']['hottitle']}" size="60" class="layui-input" placeholder="热播名称">
+                        </div> 
+                             </div>  
+                    <div class="layui-form-item">
+                            <label class="layui-form-label">显示数量：</label>
+                        <div class="layui-input-inline w150">
+                            <input name="mzadycms[s2][hotnum]" type="text" value="{$config['mzadycms']['s2']['hotnum']}" size="60" class="layui-input" placeholder="显示数量">
+                        </div> 
+                             </div>  
+                        <div class="layui-form-item">
+                      <label class="layui-form-label">指定显示参数：</label>
+                         <div class="layui-input-inline w150"><input name="mzadycms[s2][hotlevels]" type="text" value="{$config['mzadycms']['s2']['hotlevels']}" size="60" class="layui-input"></div> 
+                        <div class="layui-form-mid layui-word-aux">默认为vod_hits_day日点击量最高的不懂别修改</div>
+                        </div>  </div>
+                    <!--正在热播结束-->
+                    <!--站长推荐-->
+                        <div class="layui-tab-item">   
+                       <div class="layui-form-item">
+                        <label class="layui-form-label">站长推荐开关</label>
+                        <div class="layui-input-block">
+                        <div class="layui-input-inline w300">
+                            <input type="radio" name="mzadycms[s2][zztuijian]" value="0" title="关闭" {if condition="$config['mzadycms']['s2']['zztuijian'] == 0"}checked {/if}>
+                            <input type="radio" name="mzadycms[s2][zztuijian]" value="1" title="开启" {if condition="$config['mzadycms']['s2']['zztuijian'] == 1"}checked {/if}>
+                        </div>
+                        
+                        </div>
+                    </div>
+                    
+                     <div class="layui-form-item">
+                            <label class="layui-form-label">大标题：</label>
+                        <div class="layui-input-inline w300">
+                            <input name="mzadycms[s2][zztuijianheadline]" type="text" value="{$config['mzadycms']['s2']['zztuijianheadline']}" size="60" class="layui-input" placeholder="站长推荐">
+                        </div> 
+                             </div>                     
+                    <div class="layui-form-item">
+                            <label class="layui-form-label">副标题：</label>
+                        <div class="layui-input-inline w300">
+                            <input name="mzadycms[s2][zztuijiansubheading]" type="text" value="{$config['mzadycms']['s2']['zztuijiansubheading']}" size="60" class="layui-input" placeholder="站长精心挑选热门推荐">
+                        </div> 
+                             </div>  
+                             
+                    <div class="layui-form-item">
+                            <label class="layui-form-label">日间背景图：</label>
+                        <div class="layui-input-inline w300">
+                            <input name="mzadycms[s2][zztuijianlight]" type="text" value="{$config['mzadycms']['s2']['zztuijianlight']}" size="60" class="layui-input" placeholder="日间背景图图片地址">
+                        </div> 
+                             </div>  
+                    <div class="layui-form-item">
+                            <label class="layui-form-label">夜间背景图：</label>
+                        <div class="layui-input-inline w300">
+                            <input name="mzadycms[s2][zztuijiandark]" type="text" value="{$config['mzadycms']['s2']['zztuijiandark']}" size="60" class="layui-input" placeholder="夜间背景图图片地址">
+                        </div> 
+                             </div>  
+                             
+                    <div class="layui-form-item">
+                            <label class="layui-form-label">显示数量：</label>
+                        <div class="layui-input-inline w300">
+                            <input name="mzadycms[s2][zztuijiannum]" type="text" value="{$config['mzadycms']['s2']['zztuijiannum']}" size="60" class="layui-input" placeholder="显示数量">
+                        </div> 
+                             </div>  
+                        <div class="layui-form-item">
+                        <label class="layui-form-label">推荐值1-9：</label>
+                        <div class="layui-input-inline w300"><input name="mzadycms[s2][zztuijianlevels]" type="text" value="{$config['mzadycms']['s2']['zztuijianlevels']}" size="60" class="layui-input"></div> 
+                         <div class="layui-form-mid layui-word-aux">视频推荐值默认为：5</div>
+                        </div>  
+                        <div class="layui-form-item"><label class="layui-form-label">友情提示1</label><div class="layui-input-block"><blockquote class="layui-elem-quote" style="padding: 10px;">视频推荐值默认为：5</blockquote></div></div>
+                        
+                   </div> 
+                        <!--站长推荐结束-->
+
+                        <!--首页分类全局-->
+                        <div class="layui-tab-item">  
+                          <div class="layui-form-item">
+                        <label class="layui-form-label">首页显示分类：</label>
+                        <div class="layui-input-inline w200"><input name="mzadycms[s2][logtype]" type="text" value="{$config['mzadycms']['s2']['logtype']}" size="60" class="layui-input"></div>
+                        <div class="layui-form-mid layui-word-aux">将要在首页显示的列表分类id填入，多个用,隔开，如全显示：parent</div>
+                      </div>
+                      
+                      </div> 
+                    <!--首页分类全局结束-->
+                      
+                      
+                      <div class="layui-tab-item">
+                          <div class="layui-form-item">
+                        <label class="layui-form-label">最新影片</label>
+                        <div class="layui-input-block">
+                        <div class="layui-input-inline w300">
+                            <input type="radio" name="mzadycms[s2][new]" value="0" title="隐藏" {if condition="$config['mzadycms']['s2']['new'] == 0"}checked {/if}>
+                            <input type="radio" name="mzadycms[s2][new]" value="1" title="显示" {if condition="$config['mzadycms']['s2']['new'] == 1"}checked {/if}>
+                        </div>
+                        </div>
+                    </div>
+                        <div class="layui-form-item">
+                        <label class="layui-form-label">最新图标</label>
+                        <div class="layui-input-block">
+                        <div class="layui-input-inline w300">
+                            <input type="radio" name="mzadycms[s2][newicon]" value="0" title="隐藏" {if condition="$config['mzadycms']['s2']['newicon'] == 0"}checked {/if}>
+                            <input type="radio" name="mzadycms[s2][newicon]" value="1" title="显示" {if condition="$config['mzadycms']['s2']['newicon'] == 1"}checked {/if}>
+                        </div>
+                        </div>
+                    </div>
+                    <div class="layui-form-item">
+                            <label class="layui-form-label">最新图标颜色：</label>
+                        <div class="layui-input-inline w100">
+                            <input name="mzadycms[s2][newiconcss]" type="text" value="{$config['mzadycms']['s2']['newiconcss']}" size="60" class="layui-input" placeholder="热播图标颜色代码">
+                        </div> 
+                             </div>  
+                          <div class="layui-form-item">
+                        <label class="layui-form-label">分类ID：</label>
+                        <div class="layui-input-inline w200"><input name="mzadycms[s2][newids]" type="text" value="{$config['mzadycms']['s2']['newids']}" size="60" class="layui-input"></div>
+                        <div class="layui-form-mid layui-word-aux">最新影片的分类id填入，多个用,隔开 【默认导航分类ID为parent】</div>
+                      </div>
+                      </div> 
+                         </div>   
+                      </div>   
+
+                </div> 
+                <!--全局配置开始-->
+                <div class="layui-tab-item">
+                      <h3 class="layuih3">全局开关</h3>
+                           <div class="layui-form-item">
+                        <label class="layui-form-label">默认夜间</label>
+                        <div class="layui-input-block">
+                        <div class="layui-input-inline w200">
+                    <input type="radio" name="mzadycms[s2][mryj]" value="0" title="关闭" {if condition="$config['mzadycms']['s2']['mryj'] == 0"}checked {/if}>
+                     <input type="radio" name="mzadycms[s2][mryj]" value="1" title="开启" {if condition="$config['mzadycms']['s2']['mryj'] == 1"}checked {/if}>
+                        </div>
+                    <div class="layui-form-mid layui-word-aux">默认关闭，开启后默认夜间模式</div>
+                        </div>
+                    </div> 
+
+
+
+ 
+                       <div class="layui-form-item">
+                        <label class="layui-form-label">底部排行榜</label>
+                        <div class="layui-input-block">
+                        <div class="layui-input-inline w300">
+                    <input type="radio" name="mzadycms[s2][dbtop]" value="0" title="关闭" {if condition="$config['mzadycms']['s2']['dbtop'] == 0"}checked {/if}>
+                     <input type="radio" name="mzadycms[s2][dbtop]" value="1" title="开启" {if condition="$config['mzadycms']['s2']['dbtop'] == 1"}checked {/if}>
+                        </div>
+                        </div>
+                    </div>  
+ 
+                      <div class="layui-form-item">
+                        <label class="layui-form-label">会员</label>
+                        <div class="layui-input-block">
+                        <div class="layui-input-inline w300">
+                            <input type="radio" name="mzadycms[s2][user]" value="0" title="关闭" {if condition="$config['mzadycms']['s2']['user'] == 0"}checked {/if}>
+                            <input type="radio" name="mzadycms[s2][user]" value="1" title="开启" {if condition="$config['mzadycms']['s2']['user'] == 1"}checked {/if}>
+                        </div>
+                          <div class="layui-form-mid layui-word-aux">右上角的会员中心</div>
+                        </div>
+                    </div> 
+                          <div class="layui-form-item">
+                        <label class="layui-form-label">收藏</label>
+                        <div class="layui-input-block">
+                        <div class="layui-input-inline w300">
+                            <input type="radio" name="mzadycms[s2][shoucang]" value="0" title="关闭" {if condition="$config['mzadycms']['s2']['shoucang'] == 0"}checked {/if}>
+                            <input type="radio" name="mzadycms[s2][shoucang]" value="1" title="开启" {if condition="$config['mzadycms']['s2']['shoucang'] == 1"}checked {/if}>
+                        </div>
+                          <div class="layui-form-mid layui-word-aux">详情页收藏功能</div>
+                        </div>
+                    </div>  
+                     <div class="layui-form-item">
+                        <label class="layui-form-label">评论</label>
+                        <div class="layui-input-block">
+                        <div class="layui-input-inline w300">
+                            <input type="radio" name="mzadycms[s2][comment]" value="0" title="关闭" {if condition="$config['mzadycms']['s2']['comment'] == 0"}checked {/if}>
+                            <input type="radio" name="mzadycms[s2][comment]" value="1" title="开启" {if condition="$config['mzadycms']['s2']['comment'] == 1"}checked {/if}>
+                        </div>
+                          <div class="layui-form-mid layui-word-aux">关闭评论功能</div>
+                        </div>
+                    </div>  
+
+                </div>
+                <!--全局配置结束-->
+
+                 <div class="layui-tab-item">
+                     <div class="layui-tab layui-tab-card">
+                      <ul class="layui-tab-title"> 
+                     <li class="layui-this">网站公告</li>  
+                     <li>首页幻灯下菜单</li>
+                     <li>排行榜页面配置</li>
+
+                    </ul>
+                      <div class="layui-tab-content">
+                    <div class="layui-tab-item layui-show">
+                        <!--网站公告开始-->
+                          <div class="layui-form-item">
+                        <label class="layui-form-label">状态：</label>
+                        <div class="layui-input-inline w300">
+                            <input type="radio" name="mzadycms[s2][gonggao]" value="0" title="关闭" {if condition="$config['mzadycms']['s2']['gonggao'] == 0"}checked {/if}>
+                            <input type="radio" name="mzadycms[s2][gonggao]" value="1" title="开启" {if condition="$config['mzadycms']['s2']['gonggao'] == 1"}checked {/if}>
+                        </div>
+                    </div>
+                    <div class="layui-form-item">
+                            <label class="layui-form-label">滚动速度：</label>
+                        <div class="layui-input-inline w300">
+                            <input name="mzadycms[s2][gonggao_speed]" type="text" value="{$config['mzadycms']['s2']['gonggao_speed']}" size="60" class="layui-input" placeholder="滚动速度/单位秒比如10就是10秒">
+                        </div> 
+                             </div>  
+                    
+                    <div class="layui-form-item">
+                        <label class="layui-form-label">公告内容：</label>
+                        <div class="layui-input-block">
+                            <textarea name="mzadycms[s2][gonggao_noti]" class="layui-textarea"  placeholder="请输入公告内容<p>为一行</p>">{$config['mzadycms']['s2']['gonggao_noti']}</textarea>
+                        </div>
+                        </div>  
+                       </div>    
+                       <!--网站公告结束-->
+                         <!--导航（幻灯下）-->
+                        <div class="layui-tab-item"> 
+                    <div class="layui-form-item">
+                        <label class="layui-form-label">导航（幻灯下）</label>
+                        <div class="layui-input-block">
+                        <div class="layui-input-inline w300">
+                    <input type="radio" name="mzadycms[s2][nav_hb]" value="0" title="关闭" {if condition="$config['mzadycms']['s2']['nav_hb'] == 0"}checked {/if}>
+                     <input type="radio" name="mzadycms[s2][nav_hb]" value="1" title="开启" {if condition="$config['mzadycms']['s2']['nav_hb'] == 1"}checked {/if}>
+                        </div>
+                        </div>
+                    </div> 
+
+                         <div class="layui-form-item">
+						<div class="layui-form-item">
+                        <label class="layui-form-label">导航分类1</label>
+
+                        <div class="layui-input-inline w70">
+							<select name="mzadycms[s2][navn1]">
+                                <option value="0" {if condition="$config['mzadycms']['s2']['navn1'] == 0"}selected {/if}>隐藏</option>
+                                <option value="1" {if condition="$config['mzadycms']['s2']['navn1'] == 1"}selected {/if}>显示</option>
+                            </select>
+						</div>
+                        
+                         <div class="layui-input-inline w200">
+                            <input type="text" name="mzadycms[s2][navn1_ico]" placeholder="图标名称" value="{$config['mzadycms']['s2']['navn1_ico']}" class="layui-input">
+                        </div>
+                        <div class="layui-input-inline w150">
+                            <input type="text" name="mzadycms[s2][navn1_title]" placeholder="导航名称" value="{$config['mzadycms']['s2']['navn1_title']}" class="layui-input">
+                        </div>
+                        <div class="layui-input-inline w100">
+                            <input type="text" name="mzadycms[s2][navn1idnum]" placeholder="显示分类ID" value="{$config['mzadycms']['s2']['navn1idnum']}" class="layui-input">
+                        </div>
+                        <div class="layui-input-inline w100">
+                            <input type="text" name="mzadycms[s2][navn1idtypenum]" placeholder="显示分类数量" value="{$config['mzadycms']['s2']['navn1idtypenum']}" class="layui-input">
+                        </div>                        
+						</div>
+                         </div>  
+                        
+                         <div class="layui-form-item">
+						<div class="layui-form-item">
+                        <label class="layui-form-label">导航分类2</label>
+                        <div class="layui-input-inline w70">
+							<select name="mzadycms[s2][navn2]">
+                                <option value="0" {if condition="$config['mzadycms']['s2']['navn2'] == 0"}selected {/if}>隐藏</option>
+                                <option value="1" {if condition="$config['mzadycms']['s2']['navn2'] == 1"}selected {/if}>显示</option>
+                            </select>
+						</div>
+                         <div class="layui-input-inline w200">
+                            <input type="text" name="mzadycms[s2][navn2_ico]" placeholder="图标名称" value="{$config['mzadycms']['s2']['navn2_ico']}" class="layui-input">
+                        </div>
+                        <div class="layui-input-inline w150">
+                            <input type="text" name="mzadycms[s2][navn2_title]" placeholder="导航名称" value="{$config['mzadycms']['s2']['navn2_title']}" class="layui-input">
+                        </div>
+                        <div class="layui-input-inline w100">
+                            <input type="text" name="mzadycms[s2][navn2idnum]" placeholder="显示分类ID" value="{$config['mzadycms']['s2']['navn2idnum']}" class="layui-input">
+                        </div>
+                        <div class="layui-input-inline w100">
+                            <input type="text" name="mzadycms[s2][navn2idtypenum]" placeholder="显示分类数量" value="{$config['mzadycms']['s2']['navn2idtypenum']}" class="layui-input">
+                        </div>                        
+						</div>
+                         </div>  
+                         <div class="layui-form-item">
+						<div class="layui-form-item">
+                        <label class="layui-form-label">导航分类3</label>
+                        <div class="layui-input-inline w70">
+							<select name="mzadycms[s2][navn3]">
+                                <option value="0" {if condition="$config['mzadycms']['s2']['navn3'] == 0"}selected {/if}>隐藏</option>
+                                <option value="1" {if condition="$config['mzadycms']['s2']['navn3'] == 1"}selected {/if}>显示</option>
+                            </select>
+						</div>
+                         <div class="layui-input-inline w200">
+                            <input type="text" name="mzadycms[s2][navn3_ico]" placeholder="图标名称" value="{$config['mzadycms']['s2']['navn3_ico']}" class="layui-input">
+                        </div>
+                        <div class="layui-input-inline w150">
+                            <input type="text" name="mzadycms[s2][navn3_title]" placeholder="导航名称" value="{$config['mzadycms']['s2']['navn3_title']}" class="layui-input">
+                        </div>
+                        <div class="layui-input-inline w100">
+                            <input type="text" name="mzadycms[s2][navn3idnum]" placeholder="显示分类ID" value="{$config['mzadycms']['s2']['navn3idnum']}" class="layui-input">
+                        </div>
+                        <div class="layui-input-inline w100">
+                            <input type="text" name="mzadycms[s2][navn3idtypenum]" placeholder="显示分类数量" value="{$config['mzadycms']['s2']['navn3idtypenum']}" class="layui-input">
+                        </div>                        
+						</div>
+                         </div>  
+                         <div class="layui-form-item">
+						<div class="layui-form-item">
+                        <label class="layui-form-label">导航分类4</label>
+                        <div class="layui-input-inline w70">
+							<select name="mzadycms[s2][navn4]">
+                                <option value="0" {if condition="$config['mzadycms']['s2']['navn4'] == 0"}selected {/if}>隐藏</option>
+                                <option value="1" {if condition="$config['mzadycms']['s2']['navn4'] == 1"}selected {/if}>显示</option>
+                            </select>
+						</div>
+                         <div class="layui-input-inline w200">
+                            <input type="text" name="mzadycms[s2][navn4_ico]" placeholder="图标名称" value="{$config['mzadycms']['s2']['navn4_ico']}" class="layui-input">
+                        </div>
+                        <div class="layui-input-inline w150">
+                            <input type="text" name="mzadycms[s2][navn4_title]" placeholder="导航名称" value="{$config['mzadycms']['s2']['navn4_title']}" class="layui-input">
+                        </div>
+                        <div class="layui-input-inline w100">
+                            <input type="text" name="mzadycms[s2][navn4idnum]" placeholder="显示分类ID" value="{$config['mzadycms']['s2']['navn4idnum']}" class="layui-input">
+                        </div>
+                        <div class="layui-input-inline w100">
+                            <input type="text" name="mzadycms[s2][navn4idtypenum]" placeholder="显示分类数量" value="{$config['mzadycms']['s2']['navn4idtypenum']}" class="layui-input">
+                        </div>                        
+						</div>
+                         </div>  
+                         </div> 
+                        <!--导航（幻灯下）结束-->
+                        <!--排行榜-->
+                        <div class="layui-tab-item">  
+                          <div class="layui-form-item">
+                        <label class="layui-form-label">排行榜分类：</label>
+                        <div class="layui-input-inline w200"><input name="mzadycms[s4][ranktype]" type="text" value="{$config['mzadycms']['s4']['ranktype']}" size="60" class="layui-input"></div>
+                        <div class="layui-form-mid layui-word-aux">将要在排行榜显示分类id填入，多个用,隔开，如全显示：parent</div>
+                      </div>
+						<!--排行榜结束-->
+
+
+						  </div>
+                     </div>
+                    </div>  
+                  </div>
+
+
+                <div class="layui-tab-item">
+                      <div class="layui-tab layui-tab-card">
+                      <ul class="layui-tab-title"> 
+                     <li class="layui-this">自适应广告</li>  
+                     <li >广告添加教程</li> 
+                     
+                    </ul>
+                      <div class="layui-tab-content"> 
+                      <blockquote class="layui-elem-quote" style="margin: 20px 0;">
+                        友情提示：自适应广告兼容电脑和手机。 联盟悬浮广告添加底部广告即可！其他广告可按位置自行添加。
+                    </blockquote>
+                     <div class="layui-tab-item layui-show"> 
+                       <h3 class="layuih3">全站通栏广告</h3>
+                    <div class="layui-form-item">
+                        <label class="layui-form-label">广告状态：</label>
+                        <div class="layui-input-block">
+                            <input type="radio" name="mzadycms[s3][adqj]" value="0" title="关闭" {if condition="$config['mzadycms']['s3']['adqj'] == 0"}checked {/if}>
+                            <input type="radio" name="mzadycms[s3][adqj]" value="1" title="开启" {if condition="$config['mzadycms']['s3']['adqj'] == 1"}checked {/if}>
+                        </div>
+                    </div>
+                       <div class="layui-form-item">
+                          <div class="layui-input-block">
+                            <textarea name="mzadycms[s3][aadqj]" class="layui-textarea" placeholder="填写自定义广告代码">{$config['mzadycms']['s3']['aadqj']}</textarea>
+                        </div>
+                    </div>  
+                <h3 class="layuih3">首页广告</h3>
+                    <div class="layui-form-item">
+                        <label class="layui-form-label">广告状态：</label>
+                        <div class="layui-input-block">
+                            <input type="radio" name="mzadycms[s3][ad1]" value="0" title="关闭" {if condition="$config['mzadycms']['s3']['ad1'] == 0"}checked {/if}>
+                            <input type="radio" name="mzadycms[s3][ad1]" value="1" title="开启" {if condition="$config['mzadycms']['s3']['ad1'] == 1"}checked {/if}>
+                        </div>
+                    </div>
+                       <div class="layui-form-item">
+                          <div class="layui-input-block">
+                            <textarea name="mzadycms[s3][aad1]" class="layui-textarea" placeholder="填写自定义广告代码">{$config['mzadycms']['s3']['aad1']}</textarea>
+                        </div>
+                    </div>
+
+                      <h3 class="layuih3">详情页广告</h3>
+                    <div class="layui-form-item">
+                        <label class="layui-form-label">广告状态：</label>
+                        <div class="layui-input-block">
+                            <input type="radio" name="mzadycms[s3][ad2]" value="0" title="关闭" {if condition="$config['mzadycms']['s3']['ad2'] == 0"}checked {/if}>
+                            <input type="radio" name="mzadycms[s3][ad2]" value="1" title="开启" {if condition="$config['mzadycms']['s3']['ad2'] == 1"}checked {/if}>
+                        </div>
+                    </div>
+                       <div class="layui-form-item">
+                          <div class="layui-input-block">
+                            <textarea name="mzadycms[s3][aad2]" class="layui-textarea" placeholder="填写自定义广告代码">{$config['mzadycms']['s3']['aad2']}</textarea>
+                        </div>
+                    </div>
+
+                     <h3 class="layuih3">播放页广告</h3>
+                    <div class="layui-form-item">
+                        <label class="layui-form-label">广告状态：</label>
+                        <div class="layui-input-block">
+                            <input type="radio" name="mzadycms[s3][ad3]" value="0" title="关闭" {if condition="$config['mzadycms']['s3']['ad3'] == 0"}checked {/if}>
+                            <input type="radio" name="mzadycms[s3][ad3]" value="1" title="开启" {if condition="$config['mzadycms']['s3']['ad3'] == 1"}checked {/if}>
+                        </div>
+                    </div>
+                       <div class="layui-form-item">
+                          <div class="layui-input-block">
+                            <textarea name="mzadycms[s3][aad3]" class="layui-textarea" placeholder="填写自定义广告代码">{$config['mzadycms']['s3']['aad3']}</textarea>
+                        </div>
+                    </div>
+                    
+                    <h3 class="layuih3">筛选页广告</h3>
+                    <div class="layui-form-item">
+                        <label class="layui-form-label">广告状态：</label>
+                        <div class="layui-input-block">
+                            <input type="radio" name="mzadycms[s3][ad4]" value="0" title="关闭" {if condition="$config['mzadycms']['s3']['ad4'] == 0"}checked {/if}>
+                            <input type="radio" name="mzadycms[s3][ad4]" value="1" title="开启" {if condition="$config['mzadycms']['s3']['ad4'] == 1"}checked {/if}>
+                        </div>
+                    </div>
+                       <div class="layui-form-item">
+                          <div class="layui-input-block">
+                            <textarea name="mzadycms[s3][aad4]" class="layui-textarea" placeholder="填写自定义广告代码">{$config['mzadycms']['s3']['aad4']}</textarea>
+                        </div>
+                    </div>
+                    
+ 
+                     </div>
+
+                      <div class="layui-tab-item"> 
+                     <blockquote class="layui-elem-quote" style="margin: 20px 0;">
+                        <br> 图片广告添加：图片格式960*90  或者这个比列
+                        添加通用框架
+                        <xmp>
+                        <div class="item">
+                        <a class="mizhiady-ad-img" href="广告链接" target="_blank">
+                        <img src="广告图片链接" alt="广告名" width="100%"></a></div>
+                        </xmp>
+                      为了对称，每个框架加 <d style="color: red;">两个  a标签。</d>。 如果需要更多，就复制以此类推。
+                        <br><br>文字广告添加：<xmp><a href="#" target="_blank">广告名</a></xmp> 即可。
+                    </blockquote>
+                      
+                      </div>
+                      
+                      
+                    </div>  
+                </div>   
+                </div>
+                
+
+                    <div class="layui-tab-item">
+                    <h3 class="layuih3">主题安全</h3>
+                     <div class="layui-form-item">
+                    <label class="layui-form-label">安全功能总开关</label>
+                    <div class="layui-input-block">
+                    <div class="layui-input-inline w70">
+                    <input type="checkbox" name="mzadycms[s4][anquanoff]" {if condition="$config['mzadycms']['s4']['anquanoff'] == 1" }checked{/if} value="1" lay-skin="switch" lay-text="开启|关闭">
+                    </div>
+                    <div class="layui-form-mid layui-word-aux">关闭后下方屏蔽功能也将关闭,及时你开启了也是关闭的，需打开总开关</div>
+                    </div>
+                    </div>
+                     <div class="layui-form-item">
+                      <label class="layui-form-label">屏蔽F12</label>                        
+                        <div class="layui-input-inline w300">
+                            <input type="radio" name="mzadycms[s4][shier]" value="0" title="关闭" {if condition="$config['mzadycms']['s4']['shier'] == 0"}checked {/if}>
+                            <input type="radio" name="mzadycms[s4][shier]" value="1" title="开启" {if condition="$config['mzadycms']['s4']['shier'] == 1"}checked {/if}>
+                        </div>
+                    </div>
+                    
+                      <div class="layui-form-item">
+                      <label class="layui-form-label">屏蔽快捷键</label>                        
+                        <div class="layui-input-inline w300">
+                            <input type="radio" name="mzadycms[s4][ctrl]" value="0" title="关闭" {if condition="$config['mzadycms']['s4']['ctrl'] == 0"}checked {/if}>
+                            <input type="radio" name="mzadycms[s4][ctrl]" value="1" title="开启" {if condition="$config['mzadycms']['s4']['ctrl'] == 1"}checked {/if}>
+                        </div>
+                    </div>
+                    
+                        <div class="layui-form-item">
+                      <label class="layui-form-label">屏蔽右键</label>                        
+                        <div class="layui-input-inline w300">
+                            <input type="radio" name="mzadycms[s4][right]" value="0" title="关闭" {if condition="$config['mzadycms']['s4']['right'] == 0"}checked {/if}>
+                            <input type="radio" name="mzadycms[s4][right]" value="1" title="开启" {if condition="$config['mzadycms']['s4']['right'] == 1"}checked {/if}>
+                        </div>
+                    </div>
+                    
+                       <div class="layui-form-item">
+                      <label class="layui-form-label">禁止调试</label>                        
+                        <div class="layui-input-inline w300">
+                            <input type="radio" name="mzadycms[s4][mode]" value="0" title="关闭" {if condition="$config['mzadycms']['s4']['mode'] == 0"}checked {/if}>
+                            <input type="radio" name="mzadycms[s4][mode]" value="1" title="开启" {if condition="$config['mzadycms']['s4']['mode'] == 1"}checked {/if}>
+                        </div>
+                    </div>
+                    
+                       <div class="layui-form-item">
+                        <label class="layui-form-label">屏蔽提示信息：</label>
+                        <div class="layui-input-block w500">
+                            <textarea name="mzadycms[s4][pbtips]" class="layui-textarea"  placeholder="你知道的太多了">{$config['mzadycms']['s4']['pbtips']}</textarea>
+                        </div>
+                    </div>  
+                    
+                        
+                            <div class="layui-form-item">
+                        <label class="layui-form-label">头部代码：</label>
+                        <div class="layui-input-block">
+                            <input type="radio" name="mzadycms[s4][tbdm]" value="0" title="关闭" {if condition="$config['mzadycms']['s4']['tbdm'] == 0"}checked {/if}>
+                            <input type="radio" name="mzadycms[s4][tbdm]" value="1" title="开启" {if condition="$config['mzadycms']['s4']['tbdm'] == 1"}checked {/if}>
+                        </div>
+                    </div>
+                       <div class="layui-form-item">
+                          <div class="layui-input-inline w600">
+                            <textarea name="mzadycms[s4][tbdmtips]" class="layui-textarea" placeholder="支持填写html代码,例如某些统计站点需要验证meta标签等">{$config['mzadycms']['s4']['tbdmtips']}</textarea>
+                        </div>
+                          <div class="layui-form-mid layui-word-aux">支持填写html代码,例如某些统计站点需要验证meta标签等</div>
+                    </div>
+                    
+                           <div class="layui-form-item">
+                        <label class="layui-form-label">底部代码：</label>
+                        <div class="layui-input-block">
+                            <input type="radio" name="mzadycms[s4][dbdm]" value="0" title="关闭" {if condition="$config['mzadycms']['s4']['dbdm'] == 0"}checked {/if}>
+                            <input type="radio" name="mzadycms[s4][dbdm]" value="1" title="开启" {if condition="$config['mzadycms']['s4']['dbdm'] == 1"}checked {/if}>
+                        </div>
+                    </div>
+                       <div class="layui-form-item">
+                          <div class="layui-input-inline w600">
+                            <textarea name="mzadycms[s4][dbdmtips]" class="layui-textarea" placeholder="支持填写html代码,例如统计代码">{$config['mzadycms']['s4']['dbdmtips']}</textarea>
+                        </div>
+                          <div class="layui-form-mid layui-word-aux">支持填写html代码,例如统计代码</div>
+                    </div>
+                           <div class="layui-form-item">
+                        <label class="layui-form-label">自定义CSS：</label>
+                        <div class="layui-input-block">
+                            <input type="radio" name="mzadycms[s4][stylediy]" value="0" title="关闭" {if condition="$config['mzadycms']['s4']['stylediy'] == 0"}checked {/if}>
+                            <input type="radio" name="mzadycms[s4][stylediy]" value="1" title="开启" {if condition="$config['mzadycms']['s4']['stylediy'] == 1"}checked {/if}>
+                        </div>
+                    </div>
+                       <div class="layui-form-item">
+                          <div class="layui-input-inline w600">
+                            <textarea name="mzadycms[s4][stylecss]" class="layui-textarea" placeholder="自定义css样式">{$config['mzadycms']['s4']['stylecss']}</textarea>
+                        </div>
+                          <div class="layui-form-mid layui-word-aux">填写css样式代码不要-注意：不要填写<strong>&lt;style&gt; &lt;/style&gt;</strong></div>
+                    </div>
+                    </div>
+                    
+                     <div class="layui-tab-item">
+                    <blockquote class="layui-elem-quote" style="margin: 20px 0;">
+                 	    感谢你使用苹果cms盒子分享的源码https://maccmsbox.com/ 源码来自网络仅供交流学习使用，谢谢支持！<br/>
+      
+                    </blockquote>  
+                    <img style="width: 500px;height: 500px;display: block;margin: auto;" src="data:image/jpeg;base64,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"/>
+                     </div>
+                     
+                         <div class="layui-tab-item">
+                    <blockquote class="layui-elem-quote" style="margin: 20px 0;">
+                	    本站自定义图标部分来自于阿里巴巴矢量图标库！<br/><br/>
+                	    <a href="https://www.iconfont.cn" target="_blank" style="color:red;">点击访问阿里巴巴矢量图标库</a><br/><br/>
+                	    以下是本站引用的图标库字体<br/><br/>
+                	    查看icon图标，复制对应的icon图标代码即可使用。
+                    </blockquote>  
+                      <h3 class="layuih3">内置图标一览表</h3>
+<ul class="site-doc-icon">
+    <li>
+        <i class="layui-icon iconfont icon-shoucang"></i>
+        <div class="name">收藏</div>
+        <div class="code-name">iconfont icon-shoucang</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-xiai"></i>
+        <div class="name">喜爱</div>
+        <div class="code-name">iconfont icon-xiai</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-refresh"></i>
+        <div class="name">刷新</div>
+        <div class="code-name">iconfont icon-refresh</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-fenxiang"></i>
+        <div class="name">返回</div>
+        <div class="code-name">iconfont icon-fenxiang</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-hotfill"></i>
+        <div class="name">热门填充</div>
+        <div class="code-name">iconfont icon-hotfill</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-top"></i>
+        <div class="name">顶部</div>
+        <div class="code-name">iconfont icon-top</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-list2"></i>
+        <div class="name">列表2</div>
+        <div class="code-name">iconfont icon-list2</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-douban"></i>
+        <div class="name">豆瓣</div>
+        <div class="code-name">iconfont icon-douban</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-tengxun"></i>
+        <div class="name">腾讯</div>
+        <div class="code-name">iconfont icon-tengxun</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-hot"></i>
+        <div class="name">热门</div>
+        <div class="code-name">iconfont icon-hot</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-msg3"></i>
+        <div class="name">消息3</div>
+        <div class="code-name">iconfont icon-msg3</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-triangledownfill"></i>
+        <div class="name">下三角填充</div>
+        <div class="code-name">iconfont icon-triangledownfill</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-triangleupfill"></i>
+        <div class="name">上三角填充</div>
+        <div class="code-name">iconfont icon-triangleupfill</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-gotop"></i>
+        <div class="name">返回顶部</div>
+        <div class="code-name">iconfont icon-gotop</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-fanhuidingbu1"></i>
+        <div class="name">返回顶部1</div>
+        <div class="code-name">iconfont icon-fanhuidingbu1</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-fanhuidingbu3"></i>
+        <div class="name">返回顶部3</div>
+        <div class="code-name">iconfont icon-fanhuidingbu3</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-fanhuidingbu4"></i>
+        <div class="name">返回顶部4</div>
+        <div class="code-name">iconfont icon-fanhuidingbu4</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-douban1"></i>
+        <div class="name">豆瓣</div>
+        <div class="code-name">iconfont icon-douban1</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-duihao3"></i>
+        <div class="name">对号3</div>
+        <div class="code-name">iconfont icon-duihao3</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-love"></i>
+        <div class="name">喜欢</div>
+        <div class="code-name">iconfont icon-love</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-ego-favfull"></i>
+        <div class="name">收藏满</div>
+        <div class="code-name">iconfont icon-ego-favfull</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-tongzhi"></i>
+        <div class="name">通知</div>
+        <div class="code-name">iconfont icon-tongzhi</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-tongzhi3"></i>
+        <div class="name">通知3</div>
+        <div class="code-name">iconfont icon-tongzhi3</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-youxiang"></i>
+        <div class="name">邮箱</div>
+        <div class="code-name">iconfont icon-youxiang</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-tengxunqq"></i>
+        <div class="name">腾讯QQ</div>
+        <div class="code-name">iconfont icon-tengxunqq</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-add"></i>
+        <div class="name">添加</div>
+        <div class="code-name">iconfont icon-add</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-ranking"></i>
+        <div class="name">排名</div>
+        <div class="code-name">iconfont icon-ranking</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-del"></i>
+        <div class="name">删除</div>
+        <div class="code-name">iconfont icon-del</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-love1"></i>
+        <div class="name">喜欢1</div>
+        <div class="code-name">iconfont icon-love1</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-list"></i>
+        <div class="name">列表</div>
+        <div class="code-name">iconfont icon-list</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-youku"></i>
+        <div class="name">优酷</div>
+        <div class="code-name">iconfont icon-youku</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-suiji"></i>
+        <div class="name">随机</div>
+        <div class="code-name">iconfont icon-suiji</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-zongyi"></i>
+        <div class="name">综艺</div>
+        <div class="code-name">iconfont icon-zongyi</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-refresh1"></i>
+        <div class="name">刷新</div>
+        <div class="code-name">iconfont icon-refresh1</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-baocuo"></i>
+        <div class="name">报错</div>
+        <div class="code-name">iconfont icon-baocuo</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-search"></i>
+        <div class="name">搜索</div>
+        <div class="code-name">iconfont icon-search</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-diancai"></i>
+        <div class="name">点踩</div>
+        <div class="code-name">iconfont icon-diancai</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-round_rank_fill"></i>
+        <div class="name">圆形排名填充</div>
+        <div class="code-name">iconfont icon-round_rank_fill</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-pinglun"></i>
+        <div class="name">评论</div>
+        <div class="code-name">iconfont icon-pinglun</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-share"></i>
+        <div class="name">分享</div>
+        <div class="code-name">iconfont icon-share</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-msg"></i>
+        <div class="name">倍智观点</div>
+        <div class="code-name">iconfont icon-msg</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-duihao"></i>
+        <div class="name">对号</div>
+        <div class="code-name">iconfont icon-duihao</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-list1"></i>
+        <div class="name">列表1</div>
+        <div class="code-name">iconfont icon-list1</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-fanhuidingbu"></i>
+        <div class="name">返回顶部</div>
+        <div class="code-name">iconfont icon-fanhuidingbu</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-dianzan_kuai"></i>
+        <div class="name">点赞块</div>
+        <div class="code-name">iconfont icon-dianzan_kuai</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-tongzhi1"></i>
+        <div class="name">通知1</div>
+        <div class="code-name">iconfont icon-tongzhi1</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-del1"></i>
+        <div class="name">删除1</div>
+        <div class="code-name">iconfont icon-del1</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-zan"></i>
+        <div class="name">赞</div>
+        <div class="code-name">iconfont icon-zan</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-guanbi"></i>
+        <div class="name">关闭</div>
+        <div class="code-name">iconfont icon-guanbi</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-B-pingfen"></i>
+        <div class="name">B评分</div>
+        <div class="code-name">iconfont icon-B-pingfen</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-dropdown_arrow_down"></i>
+        <div class="name">下拉箭头</div>
+        <div class="code-name">iconfont icon-dropdown_arrow_down</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-tengxunshipin"></i>
+        <div class="name">腾讯视频1</div>
+        <div class="code-name">iconfont icon-tengxunshipin</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-goright"></i>
+        <div class="name">向右</div>
+        <div class="code-name">iconfont icon-goright</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-add1"></i>
+        <div class="name">添加1</div>
+        <div class="code-name">iconfont icon-add1</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-tongzhi2"></i>
+        <div class="name">通知2</div>
+        <div class="code-name">iconfont icon-tongzhi2</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-diancai1"></i>
+        <div class="name">点踩1</div>
+        <div class="code-name">iconfont icon-diancai1</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-fenxiang1"></i>
+        <div class="name">分享1</div>
+        <div class="code-name">iconfont icon-fenxiang1</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-add2"></i>
+        <div class="name">添加2</div>
+        <div class="code-name">iconfont icon-add2</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-tongzhi4"></i>
+        <div class="name">通知4</div>
+        <div class="code-name">iconfont icon-tongzhi4</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-love2"></i>
+        <div class="name">喜欢2</div>
+        <div class="code-name">iconfont icon-love2</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-aixin"></i>
+        <div class="name">爱心</div>
+        <div class="code-name">iconfont icon-aixin</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-dianzan"></i>
+        <div class="name">点赞</div>
+        <div class="code-name">iconfont icon-dianzan</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-aixin1"></i>
+        <div class="name">爱心1</div>
+        <div class="code-name">iconfont icon-aixin1</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-dianzan1"></i>
+        <div class="name">点赞1</div>
+        <div class="code-name">iconfont icon-dianzan1</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-search1"></i>
+        <div class="name">搜索1</div>
+        <div class="code-name">iconfont icon-search1</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-bg-history"></i>
+        <div class="name">背景历史</div>
+        <div class="code-name">iconfont icon-bg-history</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-icon-test"></i>
+        <div class="name">消息3</div>
+        <div class="code-name">iconfont icon-icon-test</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-youkuhuiyuan"></i>
+        <div class="name">优酷会员</div>
+        <div class="code-name">iconfont icon-youkuhuiyuan</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-tubiaozhizuomoban-"></i>
+        <div class="name">赞填充</div>
+        <div class="code-name">iconfont icon-tubiaozhizuomoban-</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-rijian"></i>
+        <div class="name">日间</div>
+        <div class="code-name">iconfont icon-rijian</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-gengduo"></i>
+        <div class="name">更多</div>
+        <div class="code-name">iconfont icon-gengduo</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-msg31"></i>
+        <div class="name">消息31</div>
+        <div class="code-name">iconfont icon-msg31</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-zongyi1"></i>
+        <div class="name">综艺1</div>
+        <div class="code-name">iconfont icon-zongyi1</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-douyin"></i>
+        <div class="name">抖音</div>
+        <div class="code-name">iconfont icon-douyin</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-kuaishou"></i>
+        <div class="name">快手</div>
+        <div class="code-name">iconfont icon-kuaishou</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-close"></i>
+        <div class="name">关闭</div>
+        <div class="code-name">iconfont icon-close</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-refresh-copy"></i>
+        <div class="name">刷新复制</div>
+        <div class="code-name">iconfont icon-refresh-copy</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-full_screen_full"></i>
+        <div class="name">全屏</div>
+        <div class="code-name">iconfont icon-full_screen_full</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-fenxiang2"></i>
+        <div class="name">分享2</div>
+        <div class="code-name">iconfont icon-fenxiang2</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-iconqiupianfankui"></i>
+        <div class="name">求片反馈</div>
+        <div class="code-name">iconfont icon-iconqiupianfankui</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-rijian1"></i>
+        <div class="name">日间1</div>
+        <div class="code-name">iconfont icon-rijian1</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-zongyi2"></i>
+        <div class="name">综艺2</div>
+        <div class="code-name">iconfont icon-zongyi2</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-douyin1"></i>
+        <div class="name">抖音1</div>
+        <div class="code-name">iconfont icon-douyin1</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-goTop"></i>
+        <div class="name">返回顶部</div>
+        <div class="code-name">iconfont icon-goTop</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-gengduo1"></i>
+        <div class="name">更多1</div>
+        <div class="code-name">iconfont icon-gengduo1</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-a-userset-line"></i>
+        <div class="name">用户设置线</div>
+        <div class="code-name">iconfont icon-a-userset-line</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-a-Usercertification-outlined"></i>
+        <div class="name">用户认证</div>
+        <div class="code-name">iconfont icon-a-Usercertification-outlined</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-paihangbang"></i>
+        <div class="name">排行榜</div>
+        <div class="code-name">iconfont icon-paihangbang</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-topping"></i>
+        <div class="name">置顶</div>
+        <div class="code-name">iconfont icon-topping</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-tengxunshipin1"></i>
+        <div class="name">腾讯视频</div>
+        <div class="code-name">iconfont icon-tengxunshipin1</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-youku1"></i>
+        <div class="name">优酷1</div>
+        <div class="code-name">iconfont icon-youku1</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-forward-arrow-direction-move-arrows"></i>
+        <div class="name">前进箭头</div>
+        <div class="code-name">iconfont icon-forward-arrow-direction-move-arrows</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-top1"></i>
+        <div class="name">顶部1</div>
+        <div class="code-name">iconfont icon-top1</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-a-md-refreshCopy2"></i>
+        <div class="name">刷新复制2</div>
+        <div class="code-name">iconfont icon-a-md-refreshCopy2</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-hot-for-atmosphere"></i>
+        <div class="name">氛围热门</div>
+        <div class="code-name">iconfont icon-hot-for-atmosphere</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-topping1"></i>
+        <div class="name">置顶1</div>
+        <div class="code-name">iconfont icon-topping1</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-topping2"></i>
+        <div class="name">置顶2</div>
+        <div class="code-name">iconfont icon-topping2</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-gengduo2"></i>
+        <div class="name">更多2</div>
+        <div class="code-name">iconfont icon-gengduo2</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-Topping"></i>
+        <div class="name">置顶</div>
+        <div class="code-name">iconfont icon-Topping</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-pingfen"></i>
+        <div class="name">评分</div>
+        <div class="code-name">iconfont icon-pingfen</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-baitian"></i>
+        <div class="name">白天</div>
+        <div class="code-name">iconfont icon-baitian</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-douyinzhanghao"></i>
+        <div class="name">抖音账号</div>
+        <div class="code-name">iconfont icon-douyinzhanghao</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-kuaishou1"></i>
+        <div class="name">快手1</div>
+        <div class="code-name">iconfont icon-kuaishou1</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-a-ic_ranking"></i>
+        <div class="name">排名图标</div>
+        <div class="code-name">iconfont icon-a-ic_ranking</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-dongman"></i>
+        <div class="name">动漫</div>
+        <div class="code-name">iconfont icon-dongman</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-arrow-down-2--down-move-arrow-arrows"></i>
+        <div class="name">下箭头</div>
+        <div class="code-name">iconfont icon-arrow-down-2--down-move-arrow-arrows</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-arrow-down-2--down-move-arrow-arrows1"></i>
+        <div class="name">下箭头1</div>
+        <div class="code-name">iconfont icon-arrow-down-2--down-move-arrow-arrows1</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-a-RefreshCopy"></i>
+        <div class="name">刷新复制</div>
+        <div class="code-name">iconfont icon-a-RefreshCopy</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-mti-qing-yejian"></i>
+        <div class="name">晴夜间</div>
+        <div class="code-name">iconfont icon-mti-qing-yejian</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-mti-qing-yejian1"></i>
+        <div class="name">晴夜间1</div>
+        <div class="code-name">iconfont icon-mti-qing-yejian1</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-bofangicon"></i>
+        <div class="name">播放图标</div>
+        <div class="code-name">iconfont icon-bofangicon</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-tupianicon"></i>
+        <div class="name">图片图标</div>
+        <div class="code-name">iconfont icon-tupianicon</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-zantingicon"></i>
+        <div class="name">暂停图标</div>
+        <div class="code-name">iconfont icon-zantingicon</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-tuichu"></i>
+        <div class="name">退出</div>
+        <div class="code-name">iconfont icon-tuichu</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-wenhao"></i>
+        <div class="name">问号</div>
+        <div class="code-name">iconfont icon-wenhao</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-a-pingfenxian"></i>
+        <div class="name">评分线</div>
+        <div class="code-name">iconfont icon-a-pingfenxian</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-a-pingfenmian"></i>
+        <div class="name">评分面</div>
+        <div class="code-name">iconfont icon-a-pingfenmian</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-zhanghu"></i>
+        <div class="name">账户</div>
+        <div class="code-name">iconfont icon-zhanghu</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-shouqi"></i>
+        <div class="name">收起</div>
+        <div class="code-name">iconfont icon-shouqi</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-zhankai"></i>
+        <div class="name">展开</div>
+        <div class="code-name">iconfont icon-zhankai</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-a-guanbixian"></i>
+        <div class="name">关闭线</div>
+        <div class="code-name">iconfont icon-a-guanbixian</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-langdu"></i>
+        <div class="name">朗读</div>
+        <div class="code-name">iconfont icon-langdu</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-yincang"></i>
+        <div class="name">隐藏</div>
+        <div class="code-name">iconfont icon-yincang</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-shuaxin"></i>
+        <div class="name">刷新</div>
+        <div class="code-name">iconfont icon-shuaxin</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-dianshiju"></i>
+        <div class="name">电视剧</div>
+        <div class="code-name">iconfont icon-dianshiju</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-yonghu"></i>
+        <div class="name">用户</div>
+        <div class="code-name">iconfont icon-yonghu</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-dianying"></i>
+        <div class="name">电影</div>
+        <div class="code-name">iconfont icon-dianying</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-dianying1"></i>
+        <div class="name">电影1</div>
+        <div class="code-name">iconfont icon-dianying1</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-home-filling"></i>
+        <div class="name">首页填充</div>
+        <div class="code-name">iconfont icon-home-filling</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-APPxiazai"></i>
+        <div class="name">APP下载</div>
+        <div class="code-name">iconfont icon-APPxiazai</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-Bzhan"></i>
+        <div class="name">B站</div>
+        <div class="code-name">iconfont icon-Bzhan</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-appxiazai"></i>
+        <div class="name">app下载</div>
+        <div class="code-name">iconfont icon-appxiazai</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-duanju"></i>
+        <div class="name">短剧</div>
+        <div class="code-name">iconfont icon-duanju</div>
+    </li>
+    <li>
+        <i class="layui-icon iconfont icon-duanju_juchang"></i>
+        <div class="name">短剧剧场</div>
+        <div class="code-name">iconfont icon-duanju_juchang</div>
+    </li>
+</ul>
+            </div>
+            
+              <div class="layui-tab-item gxrz">
+
+<h3 class="layuih3" style="color: #ff0057;">2025-04-01 V2.0 更新记录</h3>
+<p>1、模板优化至爱电影官网，全后台版本,几乎所有前端功能均可后台设置</p>
+<p>2、新增-首页幻灯下菜单下面分类导航以及通知功能优化</p>
+<p>3、新增-电脑端+手机端顶部导航后台控制，且可以设置图标</p>
+<p>4、新增-后台设置APP下载按钮</p>
+<p>5、新增-搜索历史下拉框和热门搜索推荐内容以及搜索空值时动画效果</p>
+<p>6、新增-手机端底部导航菜单功能方便用户迅速定位查询影片</p>
+<p>7、新增-站长推荐图标与背景图可后台控制</p>
+<p>8、新增-用户登入页夜间及日间背景图后台控制设置</p>
+<p>9、新增-今日更新的视频封面右上角新的角标</p>
+<p>10、新增-后台开关前端安全控制功能，屏蔽右键F12等功能</p>
+<p>11、新增-CDN加速文件，将部分公共文件引用字节CDN提高网站加载速度</p>
+<p>12、新增-网站加载时顶部进度条显示</p>
+<p>13、新增-海报图后台控制推荐值，以及新增自定义海报功能AD</p>
+<p>14、新增-网站首页广告+播放页+筛选页+详情页广告设置功能</p>
+<p>15、新增-重构网站底部，增加友情链接+RSS地图等功能</p>
+<p>16、新增-无图默认图片功能，如视频图片加载失败或者无图情况下，显示默认展示图片设置功能</p>
+<p>17、新增-后台设置默认夜间还是默认日间样式</p>
+<p>18、新增-视频播放页中切换线路时自动选取当前集数功能</p>
+<p>19、修复-修复点赞无法点击功能</p>
+<p>20、新增-热播推荐后台自定义设置功能</p>
+<p>21、重构-网站图标,适配当前模板主题</p>
+<p>22、重构-分类页海报图立即播放器前缀多余的图片地址以及如分类未设置海报则使用自定义海报</p>
+<p>23、修复-封面右下角显示内容,不与左上角内容重叠，修改至当前视频年份</p>
+<p>24、优化-切换海报时的动画效果</p>
+<p>25、优化-修复模板所有已知BUG</p>
+<p>26、优化代码冗余减少部分无关代码及其他已知的小bug</p>
+
+<br> 			  
+
+				 
+			  
+               </div>   
+            </div>
+        </div>
+        <div class="layui-form-item center" style="padding-top: 20px;">
+            <div class="layui-input-block">
+                <button type="submit" class="layui-btn" lay-submit="" lay-filter="formSubmit">保 存</button>
+            </div>
+        </div>
+    </form>
+</div>
+{include file="../../../application/admin/view/public/foot" /}
+<script type="text/javascript">
+    layui.use(['form','upload', 'layer'], function(){
+        // 操作对象
+        var form = layui.form
+            , layer = layui.layer
+            , upload = layui.upload;
+
+        form.on('radio(cache_type)',function(data){
+            $('.row_cache_server').hide();
+            if(data.value=='memcache' || data.value=='redis' || data.value=='memcached'){
+                $('.row_cache_server').show();
+            }
+        });
+        upload.render({
+            elem: '.layui-upload'
+            ,url: "{:url('upload/upload')}?flag=mzadycms"
+            ,method: 'post'
+            ,before: function(input) {
+                layer.msg('文件上传中...', {time:3000000});
+            },done: function(res, index, upload) {
+                var obj = this.item;
+                if (res.code == 0) {
+                    layer.msg(res.msg);
+                    return false;
+                }
+                layer.closeAll();
+                var input = $(obj).parent().parent().find('.upload-input');
+                if ($(obj).attr('lay-type') == 'image') {
+                    input.siblings('img').attr('src', res.data.file).show();
+                }
+                input.val(res.data.file);
+
+                if(res.data.thumb_class !=''){
+                    $('.'+ res.data.thumb_class).val(res.data.thumb[0].file);
+                }
+            }
+        });
+        $('.upload-input').hover(function (e){
+            var e = window.event || e;
+            var imgsrc = $(this).val();
+            if(imgsrc.trim()==""){ return; }
+            var left = e.clientX+document.body.scrollLeft+20;
+            var top = e.clientY+document.body.scrollTop+20;
+            $(".showpic").css({left:left,top:top,display:""});
+            if(imgsrc.indexOf('://')<0){ imgsrc = ROOT_PATH + '/' + imgsrc;	} else{ imgsrc = imgsrc.replace('mac:','http:'); }
+            $(".showpic_img").attr("src", imgsrc);
+        },function (e){
+            $(".showpic").css("display","none");
+        });
+
+    });
+</script>
+
+<link href="<?php echo '//'.$_SERVER['HTTP_HOST'].'/template/mizhiady/statics/css/mizhiady-font.css' ?>" rel="stylesheet" type="text/css">
+<link href="<?php echo '//'.$_SERVER['HTTP_HOST'].'/template/mizhiady/statics/mizhi_font/iconfont.css' ?>" rel="stylesheet" type="text/css">
+      
+<style>
+    .layuih3{
+    padding-left: 10px;
+    font-size: 18px;
+    line-height: 1.2;
+    border-left: 4px solid #5FB878;
+    margin: 20px 0 20px;
+    }
+.site-doc-color{margin: 15px 0;}
+.site-doc-color li div{padding: 20px 10px; color: #fff; text-align: center; border-radius: 2px; line-height: 1.6; font-size: 14px;}
+.site-doc-color li p[tips]{opacity: 0.8; font-size: 12px;}
+.site-doc-necolor li div{border-radius: 0; color: #000;}
+.site-doc-bgcolor li{padding: 20px 10px;}
+.site-doc-icon{margin-bottom: 50px; font-size: 0;}
+.site-doc-icon li{display: inline-block; vertical-align: middle; width: 14%;  line-height: 25px; padding: 20px 0; margin-right: -1px; margin-bottom: -1px; border: 1px solid #e2e2e2; font-size: 14px; text-align: center; color: #666; transition: all .3s; -webkit-transition: all .3s;word-break: break-all;}
+.site-doc-anim li{height: auto;}
+.site-doc-icon li .layui-icon{display: inline-block; font-size: 36px;}
+.site-doc-icon li .doc-icon-name,
+.site-doc-icon li .doc-icon-code{color: #c2c2c2;}
+.site-doc-icon li .doc-icon-fontclass{height: 40px; line-height: 20px; padding: 0 5px; font-size: 13px; color: #333; }
+.site-doc-icon li:hover{background-color: #f2f2f2; color: #000;}
+.gxrz p{margin-bottom: 10px;}
+.gmmizhiady{z-index:30;}
+</style>
+</body>
+</html>
